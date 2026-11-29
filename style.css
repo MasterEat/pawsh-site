@@ -1229,7 +1229,7 @@ footer img.logo {
   position: relative;
   z-index: 2;
   transition: filter 0.3s ease;
-  filter: brightness(0) invert(1); /* λευκό σε σκούρο φόντο */
+  filter: brightness(0) invert(100%) sepia(0%) saturate(100%) hue-rotate(0deg) brightness(100%); /* λευκό σε σκούρο φόντο */
 }
 
 .radial-icon img[src$="/facebooklogo.svg"] {
@@ -1259,7 +1259,8 @@ footer img.logo {
 }
 
 .radial-icon:hover img {
-  filter: brightness(0.2) invert(0);
+  /* Tint the SVG to match --accent (#063d49). */
+  filter: brightness(0) invert(16.77%) sepia(100%) saturate(389.03%) hue-rotate(143.33deg) brightness(96.48%);
 }
 
 
