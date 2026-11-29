@@ -1232,6 +1232,16 @@ footer img.logo {
   filter: brightness(0) invert(1); /* λευκό σε σκούρο φόντο */
 }
 
+.radial-icon img[src$="/facebooklogo.svg"] {
+  width: 28px;
+  height: 28px;
+}
+
+.radial-icon img[src$="/instagramlogo.svg"] {
+  width: 26px;
+  height: 26px;
+}
+
 .radial-icon::before {
   content: "";
   position: absolute;
