@@ -12,6 +12,8 @@
   <link rel="canonical" href="https://www.pawsh.gr/en/index.html">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/home.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
  <!-- Favicon & App Icons -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -181,7 +183,7 @@
       <img src="../assets/hero/salon4.webp" alt="Cute puppy in the arms of a groomer at Pawsh" class="slide slide--salon4">
     </div>
     <div class="hero-content">
-      <a href="https://www.google.com/maps/search/?api=1&query=Pawsh%20Pet%20Beauty%20Salon%2C%20Agias%20Glykerias%2062%2C%20Galatsi" class="google-review-badge" target="_blank" rel="noopener" aria-label="See Pawsh reviews on Google">⭐ 5.0 from 100+ Google reviews</a>
+      <a href="https://maps.app.goo.gl/JD591axHuFMgKmdr9" class="google-review-badge" target="_blank" rel="noopener" aria-label="See Pawsh reviews on Google">⭐ 5.0 from 100+ Google reviews</a>
       <h1>Welcome to Pawsh</h1>
       <h2>For posh paws!</h2>
       <div class="hero-actions">
@@ -387,256 +389,245 @@
     }
   </script>
 
-  <section id="philosophy" class="section philosophy">
-    <div class="philosophy-content">
-      <div class="philosophy-text">
-        <h2 class="font-bold">Our Philosophy</h2>
-        <p>At Pawsh, grooming is more than appearance—it is part of your dog’s wellbeing, comfort and everyday care.</p>
-        <p>Every dog is unique to us, so we create a friendly, positive environment built on:</p>
-        <ul>
-          <li>Expert knowledge and ongoing education.</li>
-          <li>Safe, high-quality products.</li>
-          <li>Patience, respect and a positive approach.</li>
-        </ul>
-        <p>Our goal is for every visit to Pawsh to feel calm, reassuring and enjoyable for both dogs and their people.</p>
+  <main class="home-content">
+    <section id="philosophy" class="section philosophy">
+      <div class="philosophy-content">
+        <div class="philosophy-text">
+          <h2 class="font-bold">Our Philosophy</h2>
+          <p>At Pawsh, grooming is more than appearance—it is part of your dog’s wellbeing, comfort and everyday care.</p>
+          <p>Every dog is unique to us, so we create a friendly, positive environment built on:</p>
+          <ul>
+            <li>Expert knowledge and ongoing education.</li>
+            <li>Safe, high-quality products.</li>
+            <li>Patience, respect and a positive approach.</li>
+          </ul>
+          <p>Our goal is for every visit to Pawsh to feel calm, reassuring and enjoyable for both dogs and their people.</p>
+        </div>
+        <div class="philosophy-image">
+          <img src="../pawshphotos/thephilosophy.jpg" alt="Dog enjoying grooming at Pawsh" class="photo-placeholder" loading="lazy" decoding="async">
+        </div>
       </div>
-      <div class="philosophy-image">
-        <img src="../pawshphotos/thephilosophy.jpg" alt="Dog enjoying grooming at Pawsh" class="photo-placeholder">
-      </div>
-    </div>
-  </section>
+    </section>
 
-    <section id="services" class="section services alt">
+    <section id="services" class="section services">
       <h2>Our Services</h2>
       <p class="services-intro">Professional grooming services tailored to your dog’s needs. Visit our <a href="services.html">Services</a> page for a full breakdown, or explore <a href="grooming-galatsi.html">dog grooming in Galatsi</a> for local information.</p>
-      <div class="services-grid">
-        <div class="pawsh-service-card">
-          <div class="service-card">
-          <div class="service-icon"><img src="../SVG/bath.svg" alt="" width="24" height="24"></div>
-          <h3>Bath &amp; Blow Dry</h3>
+      <div class="home-disclosures">
+        <details class="home-disclosure">
+          <summary><span class="service-icon"><img src="../SVG/bath.svg" alt="" width="24" height="24"></span><span>Bath &amp; Blow Dry</span></summary>
           <p>Give your dog the freshness they deserve with a thorough bath and professional drying that protects the coat and leaves it clean, healthy and comfortable.</p>
-          </div>
-        </div>
-        <div class="pawsh-service-card">
-          <div class="service-card">
-          <div class="service-icon"><img src="../SVG/brush.svg" alt="" width="24" height="24"></div>
-          <h3>Full Groom</h3>
+        </details>
+        <details class="home-disclosure">
+          <summary><span class="service-icon"><img src="../SVG/brush.svg" alt="" width="24" height="24"></span><span>Full Groom</span></summary>
           <p>A complete grooming session that covers the essential hygiene needs of your dog, including coat care, ear cleaning and nail trimming for everyday comfort.</p>
-          </div>
-        </div>
-        <div class="pawsh-service-card">
-          <div class="service-card">
-          <div class="service-icon"><img src="../SVG/grooming.svg" alt="" width="24" height="24"></div>
-          <h3>Full Groom &amp; Haircut</h3>
+        </details>
+        <details class="home-disclosure">
+          <summary><span class="service-icon"><img src="../SVG/grooming.svg" alt="" width="24" height="24"></span><span>Full Groom &amp; Haircut</span></summary>
           <p>Ideal for dogs that need a refreshed look, with a breed-aware haircut tailored to coat type, maintenance needs and daily lifestyle.</p>
-          </div>
-        </div>
-        <div class="pawsh-service-card">
-          <div class="service-card">
-          <div class="service-icon"><img src="../SVG/combing.svg" alt="" width="24" height="24"></div>
-          <h3>Hand Stripping</h3>
+        </details>
+        <details class="home-disclosure home-disclosure--featured">
+          <summary><span class="service-icon"><img src="../SVG/combing.svg" alt="" width="24" height="24"></span><span>Hand Stripping</span></summary>
           <p>A specialist treatment for wire-coated breeds that removes mature dead hair by hand, helping preserve the coat’s correct texture and natural finish.</p>
-          </div>
-        </div>
-        <div class="pawsh-service-card">
-          <div class="service-card">
-          <div class="service-icon"><img src="../SVG/dryer.svg" alt="" width="24" height="24"></div>
-          <h3>Full Groom &amp; Deshedding</h3>
+        </details>
+        <details class="home-disclosure">
+          <summary><span class="service-icon"><img src="../SVG/dryer.svg" alt="" width="24" height="24"></span><span>Full Groom &amp; Deshedding</span></summary>
           <p>Perfect for dogs that shed heavily, this service removes excess undercoat, supports healthy regrowth and helps keep your home cleaner.</p>
+        </details>
+      </div>
+      <a href="https://barkandgo.gr/groomers/pawsh" class="hero-cta" target="_blank" rel="noopener">Book Appointment</a>
+    </section>
+
+    <section id="gallery" class="section pawsh-gallery-section" aria-label="Dog gallery" data-gallery-path-prefix="..">
+      <div class="pawsh-gallery-container">
+        <h2 class="pawsh-gallery-heading">Pawsh Models</h2>
+        <button type="button" class="pawsh-gallery-nav pawsh-gallery-nav-prev" aria-label="Previous photos">
+          <span aria-hidden="true">&#10094;</span>
+        </button>
+        <div class="pawsh-gallery-scroller" aria-label="Pawsh photo collection" role="list">
+          <div class="pawsh-gallery-track"></div>
+        </div>
+        <button type="button" class="pawsh-gallery-nav pawsh-gallery-nav-next" aria-label="Next photos">
+          <span aria-hidden="true">&#10095;</span>
+        </button>
+        <article class="pawsh-gallery-cta" aria-label="Booking call to action">
+          <p class="cta-lead">Want your dog to look like this?</p>
+          <p>Book your appointment at Pawsh Pet Grooming.</p>
+          <a href="https://barkandgo.gr/groomers/pawsh" class="pawsh-gallery-cta-button" target="_blank" rel="noopener">Book Appointment</a>
+          <a href="gallery.html" class="pawsh-gallery-cta-button pawsh-gallery-cta-secondary">View Full Gallery</a>
+        </article>
+      </div>
+      <div class="pawsh-gallery-lightbox" aria-hidden="true" role="dialog" aria-modal="true" hidden>
+        <button type="button" class="pawsh-gallery-lightbox-close" aria-label="Close gallery">&times;</button>
+        <button type="button" class="pawsh-gallery-lightbox-control pawsh-gallery-lightbox-prev" aria-label="Previous photo">
+          <span aria-hidden="true">&#10094;</span>
+        </button>
+        <figure class="pawsh-gallery-lightbox-figure">
+          <img alt="" class="pawsh-gallery-lightbox-image">
+          <figcaption class="pawsh-gallery-lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" class="pawsh-gallery-lightbox-control pawsh-gallery-lightbox-next" aria-label="Next photo">
+          <span aria-hidden="true">&#10095;</span>
+        </button>
+      </div>
+    </section>
+
+
+    <section class="section faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="home-disclosures">
+        <details class="home-disclosure">
+          <summary>How much does grooming cost?</summary>
+          <p>Pricing depends on breed, size, coat condition and the type of service your dog needs.</p>
+        </details>
+        <details class="home-disclosure">
+          <summary>How often should a dog be groomed?</summary>
+          <p>Most dogs benefit from grooming every 4 to 8 weeks, though the ideal schedule depends on coat type, breed and lifestyle.</p>
+        </details>
+        <details class="home-disclosure">
+          <summary>What is included in a full groom?</summary>
+          <p>It usually includes a bath, drying, brushing, ear cleaning, nail trimming and, where needed, clipping or coat shaping.</p>
+        </details>
+        <details class="home-disclosure">
+          <summary>What is hand stripping?</summary>
+          <p>Hand stripping is a specialist technique that removes mature dead coat by hand to preserve the correct texture in wire-coated breeds.</p>
+        </details>
+        <details class="home-disclosure">
+          <summary>How should I prepare my dog before the appointment?</summary>
+          <p>A short walk beforehand, letting us know about allergies or sensitivities and avoiding a large meal right before the visit can all help your dog feel more comfortable.</p>
+        </details>
+        <details class="home-disclosure">
+          <summary>How long does a grooming session take?</summary>
+          <p>Appointments usually take between 1 and 3 hours depending on your dog’s size, coat condition and selected package.</p>
+        </details>
+        <details class="home-disclosure">
+          <summary>Do I need an appointment?</summary>
+          <p>Yes. Appointments help us plan enough calm, focused time for every dog.</p>
+        </details>
+        <details class="home-disclosure">
+          <summary>What products do you use?</summary>
+          <p>We use professional, dermatologically tested products selected according to each dog’s skin and coat needs.</p>
+        </details>
+        <details class="home-disclosure">
+          <summary>Can I stay with my dog during grooming?</summary>
+          <p>Yes, you may stay if it helps your dog feel more comfortable and does not create extra stress.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews">
+      <h2>Client Reviews</h2>
+      <p class="reviews-intro">Our clients’ words reflect the calm, thoughtful and premium care we aim to deliver in every visit.</p>
+      <a href="https://maps.app.goo.gl/JD591axHuFMgKmdr9" class="reviews-inline-cta" target="_blank" rel="noopener">See all Google reviews</a>
+      <div class="review-list">
+        <div class="review">
+          <div class="review-header">
+            <p class="review-author">Nitsa F.</p>
+            <div class="review-rating" aria-label="5 out of 5 stars">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+            </div>
           </div>
+          <p class="review-text">We were absolutely delighted with Alexandra’s service. She took wonderful care of our dog with professionalism and patience, and the salon was beautiful and spotless.</p>
+        </div>
+        <div class="review">
+          <div class="review-header">
+            <p class="review-author">Eleni S.</p>
+            <div class="review-rating" aria-label="5 out of 5 stars">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="review-text">Excellent work, a very friendly atmosphere and a bright, beautifully kept space. Alexandra cared for our dog as if she were her own—we will definitely be back.</p>
+        </div>
+        <div class="review">
+          <div class="review-header">
+            <p class="review-author">Giota S.</p>
+            <div class="review-rating" aria-label="5 out of 5 stars">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="review-text">Bath time is usually stressful for us, but Alexandra’s positive approach turned it into a genuinely pleasant experience. Bright space, fair prices and lovely care.</p>
+        </div>
+        <div class="review">
+          <div class="review-header">
+            <p class="review-author">Petros M.</p>
+            <div class="review-rating" aria-label="5 out of 5 stars">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="review-text">We brought Greg in for a bath and haircut and picked up what felt like a brand-new dog. Friendly service and genuine love for animals.</p>
+        </div>
+        <div class="review">
+          <div class="review-header">
+            <p class="review-author">Maria K.</p>
+            <div class="review-rating" aria-label="5 out of 5 stars">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="review-text">Our first visit to Pawsh and our little Lucky came out transformed. Professional, clean and full of warmth.</p>
+        </div>
+        <div class="review">
+          <div class="review-header">
+            <p class="review-author">Dimitris P.</p>
+            <div class="review-rating" aria-label="5 out of 5 stars">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="review-text">Wonderful salon and a fantastic result. Fair pricing, and Alexandra clearly loves what she does.</p>
         </div>
       </div>
-      <a href="https://barkandgo.gr/groomers/pawsh" class="hero-cta" target="_blank" rel="noopener">Book Appointment</a>
+      <div class="reviews-actions">
+        <a href="https://maps.app.goo.gl/JD591axHuFMgKmdr9" class="hero-cta hero-cta-secondary" target="_blank" rel="noopener">See all Google reviews</a>
+        <a href="https://barkandgo.gr/groomers/pawsh" class="hero-cta" target="_blank" rel="noopener">Book Appointment</a>
+        <p class="cta-trust-note">⭐ 5.0 from 100+ Google reviews</p>
+      </div>
     </section>
 
-  <section class="section areas-served" aria-labelledby="areas-served-title">
-    <h2 id="areas-served-title">Areas We Serve</h2>
-    <p>We regularly welcome dog parents from Galatsi and nearby neighbourhoods who are looking for premium, dependable grooming. Learn more on our dedicated page about <a href="grooming-galatsi.html">dog grooming in Galatsi</a>.</p>
-    <ul class="areas-served-list">
-      <li>Galatsi</li>
-      <li>Kypseli</li>
-      <li>Patisia</li>
-      <li>Psychiko</li>
-      <li>Filothei</li>
-    </ul>
-  </section>
-
-<section id="gallery" class="section pawsh-gallery-section alt" aria-label="Dog gallery" data-gallery-path-prefix="..">
-  <div class="pawsh-gallery-container">
-    <h2 class="pawsh-gallery-heading">Pawsh Models</h2>
-    <button type="button" class="pawsh-gallery-nav pawsh-gallery-nav-prev" aria-label="Previous photos">
-      <span aria-hidden="true">&#10094;</span>
-    </button>
-    <div class="pawsh-gallery-scroller" aria-label="Pawsh photo collection" role="list">
-      <div class="pawsh-gallery-track"></div>
-    </div>
-    <button type="button" class="pawsh-gallery-nav pawsh-gallery-nav-next" aria-label="Next photos">
-      <span aria-hidden="true">&#10095;</span>
-    </button>
-    <article class="pawsh-gallery-cta" aria-label="Booking call to action">
-      <p class="cta-lead">Want your dog to look like this?</p>
-      <p>Book your appointment at Pawsh Pet Grooming.</p>
-      <a href="https://barkandgo.gr/groomers/pawsh" class="pawsh-gallery-cta-button" target="_blank" rel="noopener">Book Appointment</a>
-      <a href="gallery.html" class="pawsh-gallery-cta-button pawsh-gallery-cta-secondary">View Full Gallery</a>
-    </article>
-  </div>
-  <div class="pawsh-gallery-lightbox" aria-hidden="true" role="dialog" aria-modal="true" hidden>
-    <button type="button" class="pawsh-gallery-lightbox-close" aria-label="Close gallery">&times;</button>
-    <button type="button" class="pawsh-gallery-lightbox-control pawsh-gallery-lightbox-prev" aria-label="Previous photo">
-      <span aria-hidden="true">&#10094;</span>
-    </button>
-    <figure class="pawsh-gallery-lightbox-figure">
-      <img src="" alt="" class="pawsh-gallery-lightbox-image">
-      <figcaption class="pawsh-gallery-lightbox-caption"></figcaption>
-    </figure>
-    <button type="button" class="pawsh-gallery-lightbox-control pawsh-gallery-lightbox-next" aria-label="Next photo">
-      <span aria-hidden="true">&#10095;</span>
-    </button>
-  </div>
-</section>
-
-
-  <section class="section faq">
-    <h2>Frequently Asked Questions</h2>
-    <div class="faq-item">
-      <div class="faq-question">How much does grooming cost?</div>
-      <div class="faq-answer">Pricing depends on breed, size, coat condition and the type of service your dog needs.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">How often should a dog be groomed?</div>
-      <div class="faq-answer">Most dogs benefit from grooming every 4 to 8 weeks, though the ideal schedule depends on coat type, breed and lifestyle.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">What is included in a full groom?</div>
-      <div class="faq-answer">It usually includes a bath, drying, brushing, ear cleaning, nail trimming and, where needed, clipping or coat shaping.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">What is hand stripping?</div>
-      <div class="faq-answer">Hand stripping is a specialist technique that removes mature dead coat by hand to preserve the correct texture in wire-coated breeds.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">How should I prepare my dog before the appointment?</div>
-      <div class="faq-answer">A short walk beforehand, letting us know about allergies or sensitivities and avoiding a large meal right before the visit can all help your dog feel more comfortable.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">How long does a grooming session take?</div>
-      <div class="faq-answer">Appointments usually take between 1 and 3 hours depending on your dog’s size, coat condition and selected package.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">Do I need an appointment?</div>
-      <div class="faq-answer">Yes. Appointments help us plan enough calm, focused time for every dog.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">What products do you use?</div>
-      <div class="faq-answer">We use professional, dermatologically tested products selected according to each dog’s skin and coat needs.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">Can I stay with my dog during grooming?</div>
-      <div class="faq-answer">Yes, you may stay if it helps your dog feel more comfortable and does not create extra stress.</div>
-    </div>
+    <section class="section reviews-thankyou" aria-label="100+ Google reviews">
+      <div class="reviews-thankyou__inner">
+        <h3>100+ Google reviews</h3>
+        <p>Thank you for your trust! Pawsh Pet Beauty Salon has reached 100+ Google reviews with a 5.0 rating. Your support inspires us to keep offering calm, careful and professional grooming for every pet.</p>
+        <a href="https://maps.app.goo.gl/JD591axHuFMgKmdr9" class="hero-cta hero-cta-secondary" target="_blank" rel="noopener">See all Google reviews</a>
+        <a href="../assets/reviews/pawsh-100-axiologiseis-google-galatsi.webp" target="_blank" rel="noopener" aria-label="Open Pawsh 100 Google reviews image in larger size">
+          <img
+          src="../assets/reviews/pawsh-100-axiologiseis-google-galatsi.webp"
+          alt="Pawsh 100 Google reviews in Galatsi - dog grooming Athens"
+          class="reviews-celebration-image"
+          loading="lazy"
+          >
+        </a>
+      </div>
     </section>
-  
-<section id="reviews" class="section reviews alt">
-  <h2>Client Reviews</h2>
-  <p class="reviews-intro">Our clients’ words reflect the calm, thoughtful and premium care we aim to deliver in every visit.</p>
-  <a href="https://www.google.com/maps/search/?api=1&query=Pawsh%20Pet%20Beauty%20Salon%2C%20Agias%20Glykerias%2062%2C%20Galatsi" class="reviews-inline-cta" target="_blank" rel="noopener">See all Google reviews</a>
-  <button class="review-carousel-btn prev" aria-label="Previous review">&#10094;</button>
-  <div class="review-list">
-    <div class="review">
-      <div class="review-header">
-        <p class="review-author">Nitsa F.</p>
-        <div class="review-rating" aria-label="5 out of 5 stars">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-        </div>
-      </div>
-      <p class="review-text">We were absolutely delighted with Alexandra’s service. She took wonderful care of our dog with professionalism and patience, and the salon was beautiful and spotless.</p>
-    </div>
-    <div class="review">
-      <div class="review-header">
-        <p class="review-author">Eleni S.</p>
-        <div class="review-rating" aria-label="5 out of 5 stars">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-        </div>
-      </div>
-      <p class="review-text">Excellent work, a very friendly atmosphere and a bright, beautifully kept space. Alexandra cared for our dog as if she were her own—we will definitely be back.</p>
-    </div>
-    <div class="review">
-      <div class="review-header">
-        <p class="review-author">Giota S.</p>
-        <div class="review-rating" aria-label="5 out of 5 stars">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-        </div>
-      </div>
-      <p class="review-text">Bath time is usually stressful for us, but Alexandra’s positive approach turned it into a genuinely pleasant experience. Bright space, fair prices and lovely care.</p>
-    </div>
-    <div class="review">
-      <div class="review-header">
-        <p class="review-author">Petros M.</p>
-        <div class="review-rating" aria-label="5 out of 5 stars">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-        </div>
-      </div>
-      <p class="review-text">We brought Greg in for a bath and haircut and picked up what felt like a brand-new dog. Friendly service and genuine love for animals.</p>
-    </div>
-    <div class="review">
-      <div class="review-header">
-        <p class="review-author">Maria K.</p>
-        <div class="review-rating" aria-label="5 out of 5 stars">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-        </div>
-      </div>
-      <p class="review-text">Our first visit to Pawsh and our little Lucky came out transformed. Professional, clean and full of warmth.</p>
-    </div>
-    <div class="review">
-      <div class="review-header">
-        <p class="review-author">Dimitris P.</p>
-        <div class="review-rating" aria-label="5 out of 5 stars">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-        </div>
-      </div>
-      <p class="review-text">Wonderful salon and a fantastic result. Fair pricing, and Alexandra clearly loves what she does.</p>
-    </div>
-  </div>
-    <button class="review-carousel-btn next" aria-label="Next review">&#10095;</button>
-    <div class="reviews-actions">
-      <a href="https://www.google.com/maps/search/?api=1&query=Pawsh%20Pet%20Beauty%20Salon%2C%20Agias%20Glykerias%2062%2C%20Galatsi" class="hero-cta hero-cta-secondary" target="_blank" rel="noopener">See all Google reviews</a>
-      <a href="https://barkandgo.gr/groomers/pawsh" class="hero-cta" target="_blank" rel="noopener">Book Appointment</a>
-      <p class="cta-trust-note">⭐ 5.0 from 100+ Google reviews</p>
-    </div>
-  </section>
 
-<section class="section award-section" aria-labelledby="award-heading">
-  <div class="award-section__content">
-    <p class="award-section__eyebrow">AWARD</p>
-    <h2 id="award-heading">Award-winning pet grooming</h2>
-    <p>Pawsh has been distinguished by the Aetoi Pet Grooming Awards, reflecting the trust and appreciation of our clients.</p>
-    <a href="https://www.aetoitisperipoiisiskatikidion.eu/profile-2741-pawsh" class="award-badge-link" target="_blank" rel="noopener noreferrer" aria-label="View the Pawsh award from Aetoi Pet Grooming Awards">
-      <img src="https://www.aetoitisperipoiisiskatikidion.eu/images/medals/2741/laureat110_black_gr.png" alt="Pawsh - Aetoi Pet Grooming Award" class="award-badge-image" width="110" height="110" loading="lazy" decoding="async">
-    </a>
-  </div>
-</section>
+    <section class="section award-section" aria-labelledby="award-heading">
+      <div class="award-section__content">
+        <p class="award-section__eyebrow">AWARD</p>
+        <h2 id="award-heading">Award-winning pet grooming</h2>
+        <p>Pawsh has been distinguished by the Aetoi Pet Grooming Awards, reflecting the trust and appreciation of our clients.</p>
+        <a href="https://www.aetoitisperipoiisiskatikidion.eu/profile-2741-pawsh" class="award-badge-link" target="_blank" rel="noopener noreferrer" aria-label="View the Pawsh award from Aetoi Pet Grooming Awards">
+          <img src="https://www.aetoitisperipoiisiskatikidion.eu/images/medals/2741/laureat110_black_gr.png" alt="Pawsh - Aetoi Pet Grooming Award" class="award-badge-image" width="110" height="110" loading="lazy" decoding="async">
+        </a>
+      </div>
+    </section>
 
-<section class="section reviews-thankyou" aria-label="100+ Google reviews">
-  <div class="reviews-thankyou__inner">
-    <h3>100+ Google reviews</h3>
-    <p>Thank you for your trust! Pawsh Pet Beauty Salon has reached 100+ Google reviews with a 5.0 rating. Your support inspires us to keep offering calm, careful and professional grooming for every pet.</p>
-    <a href="https://www.google.com/maps/search/?api=1&query=Pawsh%20Pet%20Beauty%20Salon%2C%20Agias%20Glykerias%2062%2C%20Galatsi" class="hero-cta hero-cta-secondary" target="_blank" rel="noopener">See all Google reviews</a>
-    <a href="../assets/reviews/pawsh-100-axiologiseis-google-galatsi.webp" target="_blank" rel="noopener" aria-label="Open Pawsh 100 Google reviews image in larger size">
-      <img
-        src="../assets/reviews/pawsh-100-axiologiseis-google-galatsi.webp"
-        alt="Pawsh 100 Google reviews in Galatsi - dog grooming Athens"
-        class="reviews-celebration-image"
-        loading="lazy"
-      >
-    </a>
-  </div>
-</section>
-
-    <section class="section map alt" aria-labelledby="map-title">
-      <h2 id="map-title">How to find us in Galatsi</h2>
-      <p>You can find us at 62 Agias Glykerias in Galatsi, with convenient access from nearby Athens neighbourhoods.</p>
-      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=%CE%91%CE%B3%CE%AF%CE%B1%CF%82+%CE%93%CE%BB%CF%85%CE%BA%CE%B5%CF%81%CE%AF%CE%B1%CF%82+62%2C+%CE%93%CE%B1%CE%BB%CE%AC%CF%84%CF%83%CE%B9+111+47%2C+%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1" target="_blank" rel="noopener">Open the address in Google Maps</a>
-      <iframe src="https://www.google.com/maps?q=62+Agias+Glykerias,+Galatsi,+111+47,+Greece&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <section class="section map" aria-labelledby="map-title">
+      <div class="home-location">
+        <div class="home-location__map">
+          <h2 id="map-title">How to find us in Galatsi</h2>
+          <p>You can find us at 62 Agias Glykerias in Galatsi, with convenient access from nearby Athens neighbourhoods.</p>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=%CE%91%CE%B3%CE%AF%CE%B1%CF%82+%CE%93%CE%BB%CF%85%CE%BA%CE%B5%CF%81%CE%AF%CE%B1%CF%82+62%2C+%CE%93%CE%B1%CE%BB%CE%AC%CF%84%CF%83%CE%B9+111+47%2C+%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1" target="_blank" rel="noopener">Open the address in Google Maps</a>
+          <iframe title="Map of Pawsh in Galatsi" src="https://www.google.com/maps?q=62+Agias+Glykerias,+Galatsi,+111+47,+Greece&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <section class="areas-served" aria-labelledby="areas-served-title">
+          <h2 id="areas-served-title">Areas We Serve</h2>
+          <p>We regularly welcome dog parents from Galatsi and nearby neighbourhoods who are looking for premium, dependable grooming. Learn more on our dedicated page about <a href="grooming-galatsi.html">dog grooming in Galatsi</a>.</p>
+          <ul class="areas-served-list">
+            <li>Galatsi</li>
+            <li>Kypseli</li>
+            <li>Patisia</li>
+            <li>Psychiko</li>
+            <li>Filothei</li>
+          </ul>
+        </section>
+      </div>
     </section>
 
     <section class="section cta center" aria-labelledby="final-booking-cta-title">
@@ -644,17 +635,17 @@
       <p>Book your next appointment at Pawsh Pet Grooming in just a few clicks.</p>
       <div class="hero-cta-group">
         <a href="https://barkandgo.gr/groomers/pawsh" class="hero-cta" target="_blank" rel="noopener">Book Appointment</a>
-        <a href="tel:+302104404084" class="hero-cta hero-cta-ghost">Call Us</a>
+        <a href="tel:+302104404084" class="hero-cta hero-cta-secondary">Call Us</a>
       </div>
     </section>
-
+  </main>
 
   <div id="trust-popup" class="trust-popup" role="dialog" aria-labelledby="trust-popup-title" aria-describedby="trust-popup-text" aria-live="polite" aria-hidden="true">
     <button type="button" class="trust-popup__close" id="trust-popup-close" aria-label="Close">×</button>
     <h3 id="trust-popup-title">Thank you! 🐾</h3>
     <p id="trust-popup-text">We have reached 100+ Google reviews with a 5.0 rating. Your trust means everything to us.</p>
     <div class="trust-popup__actions">
-      <a href="https://www.google.com/maps/search/?api=1&query=Pawsh%20Pet%20Beauty%20Salon%2C%20Agias%20Glykerias%2062%2C%20Galatsi" class="hero-cta hero-cta-secondary" target="_blank" rel="noopener">See reviews</a>
+      <a href="https://maps.app.goo.gl/JD591axHuFMgKmdr9" class="hero-cta hero-cta-secondary" target="_blank" rel="noopener">See reviews</a>
       <a href="https://barkandgo.gr/groomers/pawsh" class="hero-cta" target="_blank" rel="noopener">Book appointment</a>
     </div>
   </div>
@@ -740,26 +731,6 @@
       if (closeMenuButton) {
         closeMenuButton.addEventListener('click', () => setMenuState(false));
       }
-    }
-
-    document.querySelectorAll('.faq-question').forEach(function (question) {
-      question.addEventListener('click', function () {
-        question.parentElement.classList.toggle('active');
-      });
-    });
-
-    // Review carousel for mobile
-    const reviewList = document.querySelector('.review-list');
-    const prevReview = document.querySelector('.review-carousel-btn.prev');
-    const nextReview = document.querySelector('.review-carousel-btn.next');
-    if (reviewList && prevReview && nextReview) {
-      const scrollAmount = () => reviewList.clientWidth;
-      prevReview.addEventListener('click', () => {
-        reviewList.scrollBy({ left: -scrollAmount(), behavior: 'smooth' });
-      });
-      nextReview.addEventListener('click', () => {
-        reviewList.scrollBy({ left: scrollAmount(), behavior: 'smooth' });
-      });
     }
 
     const backToTop = document.getElementById('back-to-top');

@@ -74,7 +74,6 @@ document.addEventListener('DOMContentLoaded', () => {
     { src: resolveGalleryPath('assets/images/pet-grooming-galatsi-akita-xalarosi.webp'), alt: 'περιποίηση σκύλου akita στο Pawsh Pet Grooming Γαλάτσι' }
   ];
 
-  const slidesData = [];
   const slides = [];
 
   galleryImages.forEach(({ src, alt }, index) => {
@@ -98,8 +97,7 @@ document.addEventListener('DOMContentLoaded', () => {
     slide.appendChild(button);
     track.appendChild(slide);
 
-    slidesData.push({ src, alt });
-    slides.push({ slide, button });
+    slides.push({ slide, button, img });
   });
 
   if (!slides.length) {
@@ -161,13 +159,13 @@ document.addEventListener('DOMContentLoaded', () => {
   let touchStartY = 0;
 
   const clampIndex = (index) => {
-    const total = slidesData.length;
+    const total = slides.length;
     return (index + total) % total;
   };
 
   const showImage = (index) => {
     currentIndex = clampIndex(index);
-    const { src, alt } = slidesData[currentIndex];
+    const { src, alt } = slides[currentIndex].img;
     lightboxImage.src = src;
     lightboxImage.alt = alt;
     lightboxCaption.textContent = alt;
@@ -190,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
     lightboxOpen = false;
     lightbox.hidden = true;
     lightbox.setAttribute('aria-hidden', 'true');
-    lightboxImage.src = '';
+    lightboxImage.removeAttribute('src');
     document.body.classList.remove('pawsh-gallery-no-scroll');
     if (lastFocusedElement && document.contains(lastFocusedElement)) {
       lastFocusedElement.focus({ preventScroll: true });
@@ -215,10 +213,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (galleryPrevButton && galleryNextButton) {
     galleryPrevButton.addEventListener('click', () => {
-      scroller.scrollBy({ left: -getScrollStep() * 2, behavior: 'smooth' });
+      scroller.scrollBy({ left: -getScrollStep(), behavior: 'smooth' });
     });
     galleryNextButton.addEventListener('click', () => {
-      scroller.scrollBy({ left: getScrollStep() * 2, behavior: 'smooth' });
+      scroller.scrollBy({ left: getScrollStep(), behavior: 'smooth' });
     });
   }
 
