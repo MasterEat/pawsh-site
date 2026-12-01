@@ -166,6 +166,14 @@ section.hero .hero-content h2 {
   padding: 0 1rem 1rem;
 }
 
+.home-disclosure h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 0;
+  font: inherit;
+}
+
 .home-disclosure .service-icon {
   flex: 0 0 40px;
   margin: 0;
