@@ -12,9 +12,10 @@
   <link rel="canonical" href="https://www.pawsh.gr/">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
   <link rel="stylesheet" href="assets/css/home.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
  <!-- Favicon & App Icons -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -30,11 +31,21 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "PetGrooming",
+          "@type": "WebSite",
+          "@id": "https://www.pawsh.gr/#website",
+          "url": "https://www.pawsh.gr/",
+          "name": "Pawsh",
+          "alternateName": "Pawsh Pet Beauty Salon",
+          "publisher": {
+            "@id": "https://www.pawsh.gr/#localbusiness"
+          }
+        },
+        {
+          "@type": "LocalBusiness",
           "@id": "https://www.pawsh.gr/#localbusiness",
           "name": "Pawsh Pet Beauty Salon",
           "url": "https://www.pawsh.gr/",
-          "image": "https://www.pawsh.gr/logo/logo.png",
+          "image": "https://www.pawsh.gr/assets/hero/happy-dog-hero.jpg",
           "logo": "https://www.pawsh.gr/logo/logo.png",
           "description": "Premium pet grooming και καλλωπισμός σκύλων στο Γαλάτσι με θετική προσέγγιση, ασφάλεια και φροντίδα προσαρμοσμένη στις ανάγκες κάθε σκύλου.",
           "telephone": "+30 2104404084",
@@ -44,41 +55,154 @@
             "streetAddress": "Αγίας Γλυκερίας 62",
             "addressLocality": "Γαλάτσι",
             "postalCode": "111 47",
-            "addressCountry": "Ελλάδα"
+            "addressCountry": "GR"
           },
           "openingHoursSpecification": [
-            {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "11:00", "closes": "20:00"},
-            {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "10:00", "closes": "18:00"},
-            {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "11:00", "closes": "20:00"},
-            {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "11:00", "closes": "20:00"},
-            {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "17:00"}
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Tuesday",
+              "opens": "11:00",
+              "closes": "20:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Wednesday",
+              "opens": "10:00",
+              "closes": "18:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Thursday",
+              "opens": "11:00",
+              "closes": "20:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Friday",
+              "opens": "11:00",
+              "closes": "20:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Saturday",
+              "opens": "10:00",
+              "closes": "17:00"
+            }
           ],
           "areaServed": [
-            {"@type": "City", "name": "Γαλάτσι"},
-            {"@type": "City", "name": "Κυψέλη"},
-            {"@type": "City", "name": "Πατήσια"},
-            {"@type": "City", "name": "Ψυχικό"},
-            {"@type": "City", "name": "Φιλοθέη"}
+            {
+              "@type": "City",
+              "name": "Γαλάτσι"
+            },
+            {
+              "@type": "City",
+              "name": "Κυψέλη"
+            },
+            {
+              "@type": "City",
+              "name": "Πατήσια"
+            },
+            {
+              "@type": "City",
+              "name": "Ψυχικό"
+            },
+            {
+              "@type": "City",
+              "name": "Φιλοθέη"
+            }
           ],
           "sameAs": [
             "https://www.facebook.com/profile.php?id=61578078265850",
             "https://www.instagram.com/pawsh_pet_salon/",
-            "https://barkandgo.gr/groomers/pawsh"
-          ]
+            "https://barkandgo.gr/groomers/pawsh",
+            "https://maps.app.goo.gl/JD591axHuFMgKmdr9"
+          ],
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 38.0090842,
+            "longitude": 23.7462712
+          },
+          "hasMap": "https://maps.app.goo.gl/JD591axHuFMgKmdr9"
         },
         {
           "@type": "FAQPage",
           "@id": "https://www.pawsh.gr/#faq",
           "mainEntity": [
-            {"@type": "Question", "name": "Πόσο κοστίζει ένα grooming;", "acceptedAnswer": {"@type": "Answer", "text": "Το κόστος διαμορφώνεται από τη ράτσα, το μέγεθος, την κατάσταση τριχώματος και το είδος υπηρεσίας που χρειάζεται ο σκύλος."}},
-            {"@type": "Question", "name": "Πόσο συχνά χρειάζεται grooming ένας σκύλος;", "acceptedAnswer": {"@type": "Answer", "text": "Οι περισσότεροι σκύλοι ωφελούνται από grooming κάθε 4 έως 8 εβδομάδες, όμως η ιδανική συχνότητα αλλάζει ανάλογα με το τρίχωμα, τη ράτσα και τον τρόπο ζωής τους."}},
-            {"@type": "Question", "name": "Τι περιλαμβάνει ο πλήρης καλλωπισμός;", "acceptedAnswer": {"@type": "Answer", "text": "Συνήθως περιλαμβάνει μπάνιο, στέγνωμα, βούρτσισμα, καθαρισμό αυτιών, κόψιμο νυχιών και, όπου χρειάζεται, κούρεμα ή διαμόρφωση τριχώματος."}},
-            {"@type": "Question", "name": "Τι είναι το hand stripping;", "acceptedAnswer": {"@type": "Answer", "text": "Το hand stripping είναι εξειδικευμένη τεχνική απομάκρυνσης ώριμης νεκρής τρίχας με το χέρι, ώστε να διατηρείται η σωστή υφή σε σκληρότριχες ράτσες."}},
-            {"@type": "Question", "name": "Πώς προετοιμάζω τον σκύλο μου πριν το ραντεβού;", "acceptedAnswer": {"@type": "Answer", "text": "Μια σύντομη βόλτα πριν το ραντεβού, ενημέρωση για αλλεργίες ή ευαισθησίες και αποφυγή μεγάλου γεύματος αμέσως πριν βοηθούν ώστε η εμπειρία να είναι πιο άνετη."}},
-            {"@type": "Question", "name": "Πόσο διαρκεί η διαδικασία grooming;", "acceptedAnswer": {"@type": "Answer", "text": "Η διάρκεια κυμαίνεται συνήθως από 1 έως 3 ώρες, ανάλογα με το μέγεθος του σκύλου, την κατάσταση του τριχώματος και το πακέτο περιποίησης."}},
-            {"@type": "Question", "name": "Χρειάζομαι ραντεβού;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, το ραντεβού βοηθά να οργανώνεται σωστά ο χρόνος περιποίησης και να εξυπηρετείται κάθε σκύλος με ηρεμία."}},
-            {"@type": "Question", "name": "Τι προϊόντα χρησιμοποιείτε;", "acceptedAnswer": {"@type": "Answer", "text": "Χρησιμοποιούνται επαγγελματικά, δερματολογικά ελεγμένα προϊόντα που επιλέγονται ανάλογα με το δέρμα και το τρίχωμα του σκύλου."}}
-          ]
+            {
+              "@type": "Question",
+              "name": "Πόσο κοστίζει ένα grooming;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Το κόστος διαμορφώνεται από τη ράτσα, το μέγεθος, την κατάσταση τριχώματος και το είδος υπηρεσίας που χρειάζεται ο σκύλος."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Πόσο συχνά χρειάζεται grooming ένας σκύλος;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Οι περισσότεροι σκύλοι ωφελούνται από grooming κάθε 4 έως 8 εβδομάδες, όμως η ιδανική συχνότητα αλλάζει ανάλογα με το τρίχωμα, τη ράτσα και τον τρόπο ζωής τους."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Τι περιλαμβάνει ο πλήρης καλλωπισμός;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Συνήθως περιλαμβάνει μπάνιο, στέγνωμα, βούρτσισμα, καθαρισμό αυτιών, κόψιμο νυχιών και, όπου χρειάζεται, κούρεμα ή διαμόρφωση τριχώματος."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Τι είναι το hand stripping;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Το hand stripping είναι εξειδικευμένη τεχνική απομάκρυνσης ώριμης νεκρής τρίχας με το χέρι, ώστε να διατηρείται η σωστή υφή σε σκληρότριχες ράτσες."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Πώς προετοιμάζω τον σκύλο μου πριν το ραντεβού;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Μια σύντομη βόλτα πριν το ραντεβού, ενημέρωση για αλλεργίες ή ευαισθησίες και αποφυγή μεγάλου γεύματος αμέσως πριν βοηθούν ώστε η εμπειρία να είναι πιο άνετη."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Πόσο διαρκεί η διαδικασία grooming;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Η διάρκεια κυμαίνεται συνήθως από 1 έως 3 ώρες, ανάλογα με το μέγεθος του σκύλου, την κατάσταση του τριχώματος και το πακέτο περιποίησης."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Χρειάζομαι ραντεβού;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ναι, το ραντεβού βοηθά να οργανώνεται σωστά ο χρόνος περιποίησης και να εξυπηρετείται κάθε σκύλος με ηρεμία."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Τι προϊόντα χρησιμοποιείτε;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Χρησιμοποιούμε επαγγελματικά, δερματολογικά ελεγμένα προϊόντα που επιλέγονται ανάλογα με το δέρμα και το τρίχωμα του σκύλου."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Μπορώ να μείνω με τον σκύλο μου κατά τη διάρκεια του grooming;",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ναι, μπορείτε να παρακολουθείτε αν αυτό βοηθά τον σκύλο να αισθάνεται πιο άνετα και δεν του προκαλεί επιπλέον άγχος."
+              }
+            }
+          ],
+          "url": "https://www.pawsh.gr/",
+          "inLanguage": "el"
         }
       ]
     }
@@ -90,6 +214,13 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.pawsh.gr/">
   <meta property="og:locale" content="el_GR">
+  <meta property="og:image" content="https://www.pawsh.gr/assets/hero/happy-dog-hero.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1440">
+  <meta property="og:image:alt" content="Σκύλος μετά τον καλλωπισμό στο Pawsh στο Γαλάτσι">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
   <body class="home-page">
     <aside class="summer-closure-banner" data-summer-closure-banner hidden aria-label="Ανακοίνωση καλοκαιρινών διακοπών">
@@ -104,7 +235,7 @@
       <!-- Desktop header -->
       <div class="hidden md:block">
         <div class="flex items-center justify-center relative py-2 border-b border-[#d7c9a9]">
-          <a href="index.html" class="mx-auto"><img src="logo/logo.png" alt="Pawsh logo" class="h-16"></a>
+          <a href="/" class="mx-auto"><img src="logo/logo.png" alt="Pawsh logo" class="h-16"></a>
           <div class="desktop-header-actions absolute right-4 flex items-center space-x-2">
             <a href="https://www.aetoitisperipoiisiskatikidion.eu/profile-2741-pawsh" class="header-award-badge" target="_blank" rel="noopener noreferrer" aria-label="Δείτε τη διάκριση του Pawsh στους Αετούς της Περιποίησης Κατοικιδίων">
               <img src="https://www.aetoitisperipoiisiskatikidion.eu/images/medals/2741/laureat300_gold_gr.png" width="300" height="75" alt="Pawsh - Διάκριση στους Αετούς της Περιποίησης Κατοικιδίων">
@@ -121,7 +252,7 @@
           </div>
         </div>
         <nav class="flex justify-center space-x-6 py-2">
-          <a href="index.html" class="text-[#d7c9a9] hover:underline">Αρχική</a>
+          <a href="/" class="text-[#d7c9a9] hover:underline">Αρχική</a>
           <a href="about.html" class="text-[#d7c9a9] hover:underline">Η Ιστορία μας</a>
           <a href="services.html" class="text-[#d7c9a9] hover:underline">Υπηρεσίες</a>
           <a href="grooming-galatsi.html" class="text-[#d7c9a9] hover:underline">Καλλωπισμός στο Γαλάτσι</a>
@@ -141,7 +272,7 @@
           </span>
           <img src="svg/hamburger.svg" alt="" />
         </button>
-        <a href="index.html" class="mobile-header__logo"><img src="logo/logo1.png" alt="Pawsh logo" class="h-16"></a>
+        <a href="/" class="mobile-header__logo"><img src="logo/logo1.png" alt="Pawsh logo" class="h-16"></a>
         <div class="mobile-language-switcher text-[#d7c9a9]" aria-label="Language switcher"><span aria-current="true">GR</span> | <a href="en/index.html" class="hover:underline">EN</a></div>
       </div>
     </header>
@@ -149,7 +280,7 @@
     <!-- Mobile menu -->
     <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-64 h-full bg-[#d7c9a9] text-[#063d49] transform translate-x-full transition-transform duration-300 z-50 flex flex-col p-6 md:hidden"><button type="button" class="mobile-menu__close" aria-label="Close menu"><span class="mobile-menu__close-icon" aria-hidden="true">×</span><span class="mobile-menu__close-label">Close</span></button>
       <nav class="flex flex-col space-y-4">
-        <a href="index.html">Αρχική</a>
+        <a href="/">Αρχική</a>
         <a href="about.html">Η Ιστορία μας</a>
         <a href="services.html">Υπηρεσίες</a>
         <a href="grooming-galatsi.html">Καλλωπισμός στο Γαλάτσι</a>
@@ -498,7 +629,7 @@
     </section>
 
 
-    <section class="section faq">
+    <section id="faq" class="section faq">
       <h2>Συχνές Ερωτήσεις</h2>
       <div class="home-disclosures">
         <details class="home-disclosure">
@@ -695,7 +826,7 @@
       <p>Ηλεκτρονικό ταχυδρομείο: <a href="mailto:pawsh.petgroomingsalon@gmail.com">pawsh.petgroomingsalon@gmail.com</a></p>
     </div>
     <div class="footer-column">
-      <a href="index.html">
+      <a href="/">
         <img src="logo/logo2.png" alt="Pawsh Pet Beauty Salon logo" class="logo">
       </a>
       <div class="footer-socials">
