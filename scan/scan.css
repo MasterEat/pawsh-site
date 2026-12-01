@@ -16,7 +16,7 @@ html { min-width: 320px; }
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  font-family: Manrope, system-ui, sans-serif;
   color: var(--ink);
   background:
     radial-gradient(circle at top, rgba(212, 175, 55, 0.16), transparent 32rem),
@@ -132,7 +132,7 @@ a:focus-visible {
 
 .scan-eyebrow {
   margin: 0;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "EB Garamond", Georgia, serif;
   font-size: clamp(2.5rem, 12vw, 3.45rem);
   font-weight: 700;
   line-height: 1;
@@ -150,7 +150,7 @@ a:focus-visible {
 
 .scan-hero h1 {
   margin: 0.34rem 0 0;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "EB Garamond", Georgia, serif;
   color: #8a6b0d;
   font-size: clamp(1.25rem, 5vw, 1.55rem);
   font-style: italic;
@@ -216,7 +216,7 @@ a:focus-visible {
 
 .scan-card h2 {
   margin: 0 0 0.8rem;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "EB Garamond", Georgia, serif;
   color: var(--teal-deep);
   font-size: 1.5rem;
 }
