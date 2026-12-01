@@ -1,0 +1,218 @@
+.pawsh-about {
+  --about-cream: #f8f4eb;
+  --about-beige: #efe6d3;
+  --about-frame: #d7c9a9;
+  --about-border: #b6a683;
+  background: var(--about-cream);
+}
+
+.pawsh-about .pawsh-about__section {
+  max-width: none;
+  padding: clamp(2.5rem, 6vw, 5rem) 1.25rem;
+}
+
+.pawsh-about__inner {
+  width: min(100%, 70rem);
+  margin-inline: auto;
+}
+
+.pawsh-about h1,
+.pawsh-about h2,
+.pawsh-about h3 {
+  color: var(--accent);
+  font-family: "EB Garamond", Georgia, serif;
+  font-weight: 700;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.pawsh-about h1 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.pawsh-about h2 {
+  font-size: clamp(2rem, 3.6vw, 3.25rem);
+}
+
+.pawsh-about h3 {
+  font-size: 1.5rem;
+}
+
+.pawsh-about__intro,
+.pawsh-about__story-grid,
+.pawsh-about__care-intro,
+.pawsh-about__photos,
+.pawsh-about__cta {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.pawsh-about__intro p:not(.pawsh-about__eyebrow),
+.pawsh-about__story-copy {
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.75;
+}
+
+.pawsh-about__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  background: var(--about-beige);
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.pawsh-about__portrait {
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px solid var(--about-border);
+  border-radius: 1.25rem;
+  background: var(--about-beige);
+}
+
+.pawsh-about__portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 0.85rem;
+}
+
+.pawsh-about__portrait figcaption {
+  padding: 0.65rem 0.25rem 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.pawsh-about__story {
+  background: var(--about-beige);
+  border-block: 1px solid var(--about-frame);
+}
+
+.pawsh-about__training {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+}
+
+.pawsh-about__story-copy,
+.pawsh-about__training article {
+  border: 1px solid var(--about-frame);
+  border-radius: 1rem;
+  padding: clamp(1.125rem, 3vw, 2rem);
+  background: var(--about-cream);
+}
+
+.pawsh-about__story-copy p + p {
+  margin-top: 1rem;
+}
+
+.pawsh-about__training p,
+.pawsh-about__cta p {
+  margin-top: 0.5rem;
+}
+
+.pawsh-about__photos {
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+.pawsh-about__placeholder {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0.5rem;
+  min-height: clamp(13rem, 27vw, 21rem);
+  padding: 1.25rem;
+  border: 2px dashed var(--about-border);
+  border-radius: 1.25rem;
+  background: var(--about-beige);
+  color: var(--accent);
+  text-align: center;
+}
+
+.pawsh-about__placeholder + .pawsh-about__placeholder {
+  background: var(--about-cream);
+}
+
+.pawsh-about__placeholder p {
+  font: 700 1.5rem/1.2 "EB Garamond", Georgia, serif;
+}
+
+.pawsh-about .pawsh-about__closing {
+  padding-top: 0;
+}
+
+.pawsh-about__cta {
+  box-sizing: border-box;
+  align-items: center;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid var(--about-border);
+  border-radius: 1.25rem;
+  background: var(--about-beige);
+}
+
+.pawsh-about__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pawsh-about__actions a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 0.6rem 1.15rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+}
+
+.pawsh-about__actions a + a {
+  background: transparent;
+  color: var(--accent);
+}
+
+.pawsh-about__actions a:hover {
+  text-decoration: underline;
+}
+
+.pawsh-about__actions a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (min-width: 48rem) {
+  .pawsh-about__intro {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  .pawsh-about__story-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 1.25rem clamp(1.5rem, 4vw, 3rem);
+    align-items: start;
+  }
+
+  .pawsh-about__story-copy {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .pawsh-about__care-intro,
+  .pawsh-about__photos {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+
+  .pawsh-about__cta {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
