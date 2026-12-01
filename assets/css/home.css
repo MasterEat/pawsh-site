@@ -1,0 +1,392 @@
+/* Shared by the Greek and English homepages. */
+.hero {
+  font-family: Manrope, system-ui, sans-serif;
+}
+
+section.hero .hero-content h1,
+section.hero .hero-content h2 {
+  font-family: "EB Garamond", Georgia, serif;
+}
+
+section.hero .hero-content h1 {
+  font-weight: 700;
+}
+
+section.hero .hero-content h2 {
+  font-weight: 600;
+}
+
+.home-content {
+  --home-cream: #efe6d3;
+  --home-paper: #faf6ee;
+  --home-line: #c9b996;
+  --home-width: 1080px;
+  font-family: Manrope, system-ui, sans-serif;
+  color: #151d1f;
+  line-height: 1.65;
+}
+
+.home-content > .section {
+  max-width: none;
+  margin: 0;
+  padding: clamp(3rem, 6vw, 4.5rem) 20px;
+  border-top: 1px solid var(--home-line);
+  background: var(--home-cream);
+}
+
+.home-content > .section > * {
+  max-width: var(--home-width);
+  margin-inline: auto;
+}
+
+.home-content > .philosophy,
+.home-content > .pawsh-gallery-section,
+.home-content > .reviews,
+.home-content > .reviews-thankyou,
+.home-content > .map {
+  background: var(--home-paper);
+}
+
+.home-content h2 {
+  font: 700 clamp(1.75rem, 3vw, 2.25rem)/1.18 "EB Garamond", Georgia, serif;
+  margin-block: 0 1rem;
+}
+
+.home-content p {
+  margin-block: 0 1rem;
+}
+
+.home-content p a,
+.home-content .map-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.home-content :is(a, button, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.home-content .philosophy-content,
+.home-content .home-location {
+  display: grid;
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.home-content .philosophy-image {
+  max-width: none;
+}
+
+.home-content .photo-placeholder {
+  display: block;
+  border: 1px solid var(--home-line);
+  border-radius: 16px;
+  height: auto;
+  aspect-ratio: auto;
+}
+
+.home-content .philosophy-text ul {
+  padding: 0;
+  margin: 1.25rem 0;
+  list-style: none;
+  border-block: 1px solid var(--home-line);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.home-content .philosophy-text li {
+  padding-block: 0.7rem;
+}
+
+.home-content .philosophy-text li + li {
+  border-top: 1px solid var(--home-line);
+}
+
+.home-content .services,
+.home-content .faq h2,
+.home-content .reviews,
+.home-content .pawsh-gallery-heading,
+.home-content .areas-served {
+  text-align: left;
+}
+
+.home-content .services-intro {
+  margin-bottom: 1.5rem;
+}
+
+.home-content .services > .hero-cta {
+  display: table;
+  margin-left: max(0px, calc((100% - var(--home-width)) / 2));
+}
+
+.home-disclosures {
+  background: var(--home-paper);
+  border: 1px solid var(--home-line);
+  border-radius: 12px;
+}
+
+.home-disclosure + .home-disclosure {
+  border-top: 1px solid var(--home-line);
+}
+
+.home-disclosure > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.8rem 1rem;
+  min-height: 48px;
+  list-style: none;
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.home-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.home-disclosure > summary::after {
+  content: "";
+  flex: 0 0 0.55rem;
+  height: 0.55rem;
+  margin-left: auto;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.home-disclosure[open] > summary::after {
+  transform: rotate(225deg);
+}
+
+.home-content .home-disclosure p {
+  margin: 0;
+  padding: 0 1rem 1rem;
+}
+
+.home-disclosure .service-icon {
+  flex: 0 0 40px;
+  margin: 0;
+  background: var(--home-cream);
+}
+
+.home-disclosure--featured {
+  background: #e5d9be;
+}
+
+.home-content .pawsh-gallery-container {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 0.75rem;
+  padding: 0;
+}
+
+.home-content .pawsh-gallery-heading {
+  grid-column: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.home-content .pawsh-gallery-nav {
+  grid-row: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+}
+
+.home-content .pawsh-gallery-nav-prev {
+  grid-column: 2;
+}
+
+.home-content .pawsh-gallery-nav-next {
+  grid-column: 3;
+}
+
+.home-content .pawsh-gallery-scroller {
+  grid-column: 1 / -1;
+  scroll-snap-type: x mandatory;
+}
+
+.home-content .pawsh-gallery-track {
+  grid-auto-columns: 100%;
+  gap: 14px;
+}
+
+.home-content .pawsh-gallery-slide {
+  scroll-snap-align: start;
+  box-shadow: none;
+  border: 1px solid var(--home-line);
+}
+
+.home-content .pawsh-gallery-slide-button {
+  height: 100%;
+}
+
+.home-content .pawsh-gallery-slide-button img {
+  aspect-ratio: 4 / 3;
+}
+
+.home-content .pawsh-gallery-cta {
+  width: 100%;
+  max-width: none;
+  margin-top: 0.5rem;
+  border: 1px solid var(--home-line);
+  background: var(--home-cream);
+  color: var(--accent);
+}
+
+.home-content .pawsh-gallery-cta-button {
+  background: var(--accent);
+  color: #fff;
+}
+
+.home-content .pawsh-gallery-cta-secondary {
+  background: var(--home-paper);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.home-content .review-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 1rem;
+}
+
+.home-content .review {
+  min-height: 0;
+  justify-content: flex-start;
+  background: var(--home-cream);
+  border-color: var(--home-line);
+  box-shadow: none;
+}
+
+.home-content .review:hover {
+  transform: none;
+}
+
+.home-content .review .stars {
+  color: #8a5a00;
+}
+
+.home-content .review p {
+  margin: 0;
+}
+
+.home-content .reviews-actions,
+.home-content .hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.home-content .reviews-actions {
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+.home-content .hero-cta {
+  border-color: var(--accent);
+}
+
+.home-content .hero-cta-secondary {
+  background: var(--home-paper);
+  color: var(--accent);
+}
+
+.home-content .hero-cta-secondary:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.home-content .reviews-actions > *,
+.home-content .hero-cta-group > .hero-cta {
+  margin: 0;
+}
+
+.home-content > .reviews-thankyou {
+  padding-block: 1.5rem;
+}
+
+.home-content .reviews-thankyou__inner {
+  background: var(--home-cream);
+  border-color: var(--home-line);
+  box-shadow: none;
+}
+
+.home-content .reviews-celebration-image {
+  display: block;
+  width: min(100%, 360px);
+  height: auto;
+  margin: 1rem auto 0;
+}
+
+.home-content .home-location__map {
+  min-width: 0;
+}
+
+.home-content .map-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.home-content .map iframe {
+  display: block;
+  border: 1px solid var(--home-line);
+  border-radius: 16px;
+}
+
+.home-content .areas-served {
+  width: 100%;
+  padding: 1.25rem;
+  background: var(--home-cream);
+  border: 1px solid var(--home-line);
+  border-radius: 16px;
+}
+
+.home-content .areas-served h2 {
+  font-size: 1.65rem;
+}
+
+.home-content .areas-served-list {
+  justify-content: flex-start;
+  gap: 0.5rem;
+}
+
+.home-content .areas-served-list li {
+  background: var(--home-paper);
+  border-color: var(--home-line);
+  padding: 0.3rem 0.75rem;
+}
+
+.home-content > .cta {
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .home-content .philosophy-content {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: center;
+  }
+
+  .home-content .philosophy-image {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .home-content .philosophy-text {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .home-content .home-location {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+
+  .home-content .pawsh-gallery-track {
+    grid-auto-columns: calc((100% - 28px) / 3);
+  }
+}
