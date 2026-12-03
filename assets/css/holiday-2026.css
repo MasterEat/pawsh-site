@@ -1,0 +1,117 @@
+/* Seasonal decoration. Remove the stylesheet link to turn off the whole layer. */
+.pawsh-holiday-garlands {
+  position: relative;
+  z-index: 3;
+  height: 0;
+  pointer-events: none;
+}
+
+.pawsh-holiday-garland {
+  --garland-width: clamp(32px, 3.8vw, 58px);
+  --garland-repeat-height: calc(var(--garland-width) * 3.31);
+  position: absolute;
+  top: 0;
+  width: var(--garland-width);
+  height: clamp(240px, 46vh, 500px);
+  background: url("../holiday/garland.webp") left top / 100% auto repeat-y;
+  mask-image: linear-gradient(to bottom, #000 84%, transparent);
+}
+
+.pawsh-holiday-garland--left {
+  left: 3px;
+}
+
+.pawsh-holiday-garland--right {
+  right: 3px;
+  transform: scaleX(-1);
+}
+
+.pawsh-holiday-garland::before,
+.pawsh-holiday-garland::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-repeat: repeat-y;
+  background-size: 100% var(--garland-repeat-height);
+  opacity: 0.88;
+}
+
+.pawsh-holiday-garland::before {
+  background-image:
+    radial-gradient(circle at 44% 17%, #fff6cf 0 2%, #ffd27b 4%, transparent 13%),
+    radial-gradient(circle at 64% 48%, #fff3cc 0 2%, #f5bc63 4%, transparent 13%),
+    radial-gradient(circle at 33% 79%, #fff7da 0 2%, #ffd081 4%, transparent 13%);
+}
+
+.pawsh-holiday-garland::after {
+  background-image:
+    radial-gradient(circle at 56% 29%, #ffd9ca 0 2%, #ff505a 5%, transparent 15%),
+    radial-gradient(circle at 42% 65%, #ffd3c6 0 2%, #f94153 5%, transparent 15%),
+    radial-gradient(circle at 56% 92%, #ffe1d4 0 2%, #f94a56 5%, transparent 15%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pawsh-holiday-garland::before {
+    animation: pawsh-holiday-twinkle 2.4s ease-in-out 2;
+  }
+
+  .pawsh-holiday-garland::after {
+    animation: pawsh-holiday-twinkle 2.4s ease-in-out 2 reverse;
+  }
+
+  .pawsh-holiday-garland--right::before,
+  .pawsh-holiday-garland--right::after {
+    animation-delay: -1.2s;
+  }
+}
+
+@keyframes pawsh-holiday-twinkle {
+  0%, 100% { opacity: 0.88; }
+  50% { opacity: 0.36; }
+}
+
+.pawsh-holiday-trees {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.pawsh-holiday-trees::before,
+.pawsh-holiday-trees::after {
+  content: "";
+  position: absolute;
+  bottom: clamp(12px, 3vw, 40px);
+  width: clamp(60px, 8.5vw, 114px);
+  aspect-ratio: 114 / 156;
+  background: url("../holiday/tree.webp") center / contain no-repeat;
+  filter: drop-shadow(0 3px 4px #071b1766);
+}
+
+.pawsh-holiday-trees::before {
+  left: clamp(22px, 5vw, 100px);
+}
+
+.pawsh-holiday-trees::after {
+  right: clamp(22px, 5vw, 100px);
+  transform: scaleX(-1);
+}
+
+@media (max-width: 700px) {
+  .pawsh-holiday-garland {
+    --garland-width: clamp(15px, 5vw, 22px);
+    height: clamp(100px, 22vh, 180px);
+  }
+
+  .pawsh-holiday-garland--left { left: 0; }
+  .pawsh-holiday-garland--right { right: 0; }
+
+  .pawsh-holiday-trees::before,
+  .pawsh-holiday-trees::after {
+    bottom: 10px;
+    width: clamp(30px, 11vw, 58px);
+  }
+
+  .pawsh-holiday-trees::before { left: 10px; }
+  .pawsh-holiday-trees::after { right: 10px; }
+}
