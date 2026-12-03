@@ -66,6 +66,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const galleryImages = [
     { src: resolveGalleryPath('assets/images/pet-grooming-galatsi-poodle-kourema-fiogkos.webp'), alt: 'κούρεμα σκύλου poodle στο Pawsh Γαλάτσι' },
     { src: resolveGalleryPath('assets/images/pet-grooming-galatsi-german-shepherd-kanapes.webp'), alt: 'περιποίηση σκύλου german shepherd στο Pawsh Γαλάτσι' },
+    {
+      src: resolveGalleryPath('assets/images/pawsh-irish-setter.webp'),
+      alt: document.documentElement.lang === 'en'
+        ? 'Irish Setter on the blue sofa at Pawsh'
+        : 'Ιρλανδικό Σέτερ στον μπλε καναπέ του Pawsh',
+    },
     { src: resolveGalleryPath('assets/images/pet-grooming-galatsi-pomeranian-bowtie.webp'), alt: 'περιποίηση σκύλου pomeranian στο Pawsh Pet Grooming Γαλάτσι' },
     { src: resolveGalleryPath('assets/images/pet-grooming-galatsi-husky-bandana.webp'), alt: 'κούρεμα σκύλου husky στο Pawsh Γαλάτσι' },
     { src: resolveGalleryPath('assets/images/pet-grooming-galatsi-labrador-retriever.webp'), alt: 'περιποίηση σκύλου labrador retriever στο Pawsh Γαλάτσι' },

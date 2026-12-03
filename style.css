@@ -2346,3 +2346,9 @@ footer a {
     padding-bottom: 2.75rem;
   }
 }
+
+.pawsh-gallery-slide img[src$="/pawsh-irish-setter.webp"],
+.gallery-paw-bg .gallery-grid img[src$="/pawsh-irish-setter.webp"] {
+  object-fit: contain;
+  background-color: #eee5d3;
+}
