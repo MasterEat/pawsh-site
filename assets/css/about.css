@@ -119,21 +119,18 @@
 }
 
 .pawsh-about__photos {
-  margin-top: clamp(1.5rem, 4vw, 3rem);
+  width: min(100%, 18rem);
+  margin: clamp(1.5rem, 4vw, 3rem) auto 0;
 }
 
 .pawsh-about__photo {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 5;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center bottom;
   border-radius: 1.25rem;
-}
-
-.pawsh-about__photo--cat {
-  object-position: center 55%;
 }
 
 .pawsh-about .pawsh-about__closing {
@@ -199,14 +196,13 @@
     grid-row: 1 / span 2;
   }
 
-  .pawsh-about__care-intro,
-  .pawsh-about__photos {
+  .pawsh-about__care-intro {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   }
 
-  .pawsh-about__photo {
-    height: clamp(16rem, 27vw, 21rem);
-    aspect-ratio: auto;
+  .pawsh-about__photos {
+    width: min(100%, 41rem);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .pawsh-about__cta {
