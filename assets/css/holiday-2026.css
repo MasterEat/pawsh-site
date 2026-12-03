@@ -120,7 +120,7 @@
   .pawsh-holiday-trees::after { right: 10px; }
 }
 
-#mobile-menu:has(> .pawsh-holiday-menu-garland) {
+#mobile-menu:has(.pawsh-holiday-menu-garland) {
   overflow-y: auto;
 }
 
@@ -179,17 +179,21 @@
   border-radius: 0 0 50% 50%;
 }
 
-#mobile-menu:has(> .pawsh-holiday-menu-ornaments) > .pawsh-holiday-menu-garland {
+#mobile-menu .pawsh-holiday-menu-garland--above-booking {
   position: relative;
   align-self: center;
   flex: 0 0 24px;
   width: calc(100% + 3rem);
-  margin: 12px -1.5rem -1.5rem;
+  margin: 0 -1.5rem;
   container-type: inline-size;
   pointer-events: none;
 }
 
-#mobile-menu:has(> .pawsh-holiday-menu-ornaments) > .pawsh-holiday-menu-garland::before {
+#mobile-menu .pawsh-holiday-menu-garland--above-booking + .btn {
+  margin-top: 6px;
+}
+
+#mobile-menu .pawsh-holiday-menu-garland--above-booking::before {
   content: "";
   position: absolute;
   inset: 50% auto auto 50%;
@@ -200,7 +204,7 @@
   mask-image: none;
 }
 
-#mobile-menu:has(> .pawsh-holiday-menu-ornaments) > .pawsh-holiday-menu-garland::after {
+#mobile-menu .pawsh-holiday-menu-garland--above-booking::after {
   content: none;
 }
 
