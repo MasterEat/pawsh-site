@@ -77,28 +77,43 @@
   pointer-events: none;
 }
 
-.pawsh-holiday-trees::before,
-.pawsh-holiday-trees::after {
-  content: "";
+.pawsh-holiday-tree {
   position: absolute;
   bottom: clamp(12px, 3vw, 40px);
   width: clamp(81px, 11.5vw, 154px);
   aspect-ratio: 114 / 156;
-  background:
-    radial-gradient(circle at 50% 32%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
-    radial-gradient(circle at 41% 55%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
-    radial-gradient(circle at 62% 72%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
-    url("../holiday/tree.webp") center / contain no-repeat;
+  background: url("../holiday/tree.webp") center / contain no-repeat;
   filter: drop-shadow(0 3px 4px #071b1766);
 }
 
-.pawsh-holiday-trees::before {
-  left: clamp(33px, 7.5vw, 150px);
+.pawsh-holiday-tree::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 32%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
+    radial-gradient(circle at 41% 55%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
+    radial-gradient(circle at 62% 72%, #fff8df 0 1px, #ffc96c 2px, transparent 6px);
+  opacity: 0.88;
 }
 
-.pawsh-holiday-trees::after {
-  right: clamp(33px, 7.5vw, 150px);
+.pawsh-holiday-tree--left {
+  left: clamp(41px, 9.5vw, 180px);
+}
+
+.pawsh-holiday-tree--right {
+  right: clamp(41px, 9.5vw, 180px);
   transform: scaleX(-1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pawsh-holiday-tree::before {
+    animation: pawsh-holiday-twinkle 2.4s ease-in-out 2;
+  }
+
+  .pawsh-holiday-tree--right::before {
+    animation-delay: 0.2s;
+  }
 }
 
 @media (max-width: 700px) {
@@ -110,14 +125,13 @@
   .pawsh-holiday-garland--left { left: 0; }
   .pawsh-holiday-garland--right { right: 0; }
 
-  .pawsh-holiday-trees::before,
-  .pawsh-holiday-trees::after {
+  .pawsh-holiday-tree {
     bottom: 10px;
     width: clamp(42px, 14vw, 72px);
   }
 
-  .pawsh-holiday-trees::before { left: 10px; }
-  .pawsh-holiday-trees::after { right: 10px; }
+  .pawsh-holiday-tree--left { left: 14px; }
+  .pawsh-holiday-tree--right { right: 14px; }
 }
 
 #mobile-menu:has(.pawsh-holiday-menu-garland) {
