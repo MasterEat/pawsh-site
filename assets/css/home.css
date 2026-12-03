@@ -399,3 +399,120 @@ section.hero .hero-content h2 {
     grid-auto-columns: calc((100% - 28px) / 3);
   }
 }
+
+.home-content > .pawsh-story {
+  padding-block: clamp(1.25rem, 3vw, 2rem);
+}
+
+.pawsh-story__card {
+  display: grid;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  padding: clamp(0.85rem, 2vw, 1.5rem);
+  border: 1px solid var(--home-line);
+  border-radius: 1rem;
+  background: var(--home-paper);
+}
+
+.pawsh-story__cover img,
+.pawsh-story__photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.65rem;
+}
+
+.pawsh-story__cover img {
+  aspect-ratio: 4 / 3;
+  max-height: 12rem;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.home-content .pawsh-story__label {
+  margin-bottom: 0.35rem;
+  color: #36555c;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.home-content .pawsh-story h2 {
+  margin-bottom: 0.55rem;
+  color: #063d49;
+}
+
+.pawsh-story__open,
+.pawsh-story__close button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 0.6rem;
+  background: #063d49;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pawsh-story__open {
+  padding: 0.55rem 1rem;
+}
+
+.home-content .pawsh-story :is(button):focus-visible {
+  outline: 2px solid #063d49;
+  outline-offset: 3px;
+}
+
+.pawsh-story__dialog {
+  position: fixed;
+  inset: 0;
+  width: min(42rem, calc(100% - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--home-line);
+  border-radius: 1rem;
+  background: var(--home-paper);
+  color: inherit;
+}
+
+.pawsh-story__dialog:not([open]) {
+  display: none;
+}
+
+.pawsh-story__dialog::backdrop {
+  background: rgb(9 26 31 / 68%);
+}
+
+html:has(.pawsh-story__dialog[open]) {
+  overflow: hidden;
+}
+
+.pawsh-story__dialog-body {
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+.pawsh-story__close {
+  float: inline-end;
+  margin-inline-start: 0.65rem;
+}
+
+.pawsh-story__close button {
+  padding: 0;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.pawsh-story__photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.5rem, 2vw, 1rem);
+  margin-block: 1.25rem;
+}
+
+@media (min-width: 40rem) {
+  .pawsh-story__card {
+    grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+  }
+}
