@@ -82,22 +82,22 @@
   content: "";
   position: absolute;
   bottom: clamp(12px, 3vw, 40px);
-  width: clamp(60px, 8.5vw, 114px);
+  width: clamp(76px, 11vw, 150px);
   aspect-ratio: 114 / 156;
   background:
     radial-gradient(circle at 50% 32%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
     radial-gradient(circle at 41% 55%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
     radial-gradient(circle at 62% 72%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
     url("../holiday/tree.webp") center / contain no-repeat;
-  filter: drop-shadow(0 3px 4px #071b1766);
+  filter: brightness(1.16) drop-shadow(0 3px 4px #071b1766);
 }
 
 .pawsh-holiday-trees::before {
-  left: clamp(22px, 5vw, 100px);
+  left: clamp(33px, 7.5vw, 150px);
 }
 
 .pawsh-holiday-trees::after {
-  right: clamp(22px, 5vw, 100px);
+  right: clamp(33px, 7.5vw, 150px);
   transform: scaleX(-1);
 }
 
@@ -109,7 +109,9 @@
 
   .pawsh-holiday-garland--left { left: 0; }
   .pawsh-holiday-garland--right { right: 0; }
+}
 
+@media (max-width: 767px) {
   .pawsh-holiday-trees::before,
   .pawsh-holiday-trees::after {
     bottom: 10px;
@@ -127,9 +129,9 @@
 .pawsh-holiday-menu-garland {
   position: relative;
   align-self: center;
-  flex: 0 0 22px;
-  width: 76px;
-  margin-bottom: 6px;
+  flex: 0 0 44px;
+  width: min(160px, 100%);
+  margin-bottom: 10px;
   pointer-events: none;
 }
 
@@ -141,17 +143,19 @@
 }
 
 .pawsh-holiday-menu-garland::before {
-  width: 22px;
-  height: 73px;
+  width: 44px;
+  height: 160px;
   inset: 50% auto auto 50%;
   transform: translate(-50%, -50%) rotate(-90deg);
-  background: url("../holiday/garland.webp") center / contain no-repeat;
+  background: url("../holiday/garland.webp") center / 100% 100% no-repeat;
   mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent);
 }
 
 .pawsh-holiday-menu-garland::after {
   background:
-    radial-gradient(circle at 25% 51%, #fff7da 0 1px, #ffc96c 2px, transparent 5px),
+    radial-gradient(circle at 12% 52%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
+    radial-gradient(circle at 30% 43%, #fff7da 0 1px, #ffc96c 2px, transparent 5px),
     radial-gradient(circle at 50% 44%, #fff7da 0 1px, #ffc96c 2px, transparent 5px),
-    radial-gradient(circle at 75% 53%, #fff7da 0 1px, #ffc96c 2px, transparent 5px);
+    radial-gradient(circle at 70% 53%, #fff7da 0 1px, #ffc96c 2px, transparent 5px),
+    radial-gradient(circle at 88% 46%, #fff8df 0 1px, #ffc96c 2px, transparent 6px);
 }
