@@ -426,3 +426,11 @@ document.addEventListener('DOMContentLoaded', () => {
     mediaQuery.addListener(handleChange);
   }
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+  const storyDialog = document.getElementById('pawsh-story-dialog');
+  const storyButton = document.querySelector('[data-pawsh-story-open]');
+  if (!storyDialog || !storyButton) return;
+
+  storyButton.addEventListener('click', () => storyDialog.showModal());
+});

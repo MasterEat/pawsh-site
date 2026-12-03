@@ -548,6 +548,34 @@
   </script>
 
   <main class="home-content">
+    <section class="section pawsh-story" aria-labelledby="pawsh-story-heading">
+      <div class="pawsh-story__card">
+        <div class="pawsh-story__cover">
+          <img src="assets/images/pawsh-pomeranian-story-01.webp" alt="Το πρώτο Πομεράνιαν της ιστορίας" width="800" height="600" loading="lazy" decoding="async">
+        </div>
+        <div class="pawsh-story__copy">
+          <p class="pawsh-story__label">Αληθινή ιστορία</p>
+          <h2 id="pawsh-story-heading">Μια απρόσμενη συνάντηση στο Pawsh</h2>
+          <p>Δύο Πομεράνιαν ήρθαν για καλλωπισμό στο Γαλάτσι. Όσο οι ιδιοκτήτες τους περίμεναν, μια κουβέντα αποκάλυψε κάτι απίθανο.</p>
+          <button type="button" class="pawsh-story__open" data-pawsh-story-open aria-haspopup="dialog" aria-controls="pawsh-story-dialog">Διάβασε την ιστορία</button>
+        </div>
+      </div>
+      <dialog id="pawsh-story-dialog" class="pawsh-story__dialog" aria-labelledby="pawsh-story-dialog-title">
+        <div class="pawsh-story__dialog-body">
+          <form method="dialog" class="pawsh-story__close">
+            <button type="submit" aria-label="Κλείσιμο ιστορίας" autofocus>×</button>
+          </form>
+          <p class="pawsh-story__label">Αληθινή ιστορία</p>
+          <h2 id="pawsh-story-dialog-title">Μια απρόσμενη συνάντηση στο Pawsh</h2>
+          <p>Δύο ανοιχτόχρωμα Πομεράνιαν βρέθηκαν τυχαία στο Pawsh την ίδια μέρα για καλλωπισμό. Όσο η Αλεξάνδρα τα φρόντιζε, οι ιδιοκτήτες τους έπιασαν κουβέντα για τα σκυλάκια τους.</p>
+          <div class="pawsh-story__photos">
+            <img src="assets/images/pawsh-pomeranian-story-01.webp" alt="Το πρώτο Πομεράνιαν της ιστορίας" width="800" height="600" loading="lazy" decoding="async">
+            <img src="assets/images/pawsh-pomeranian-story-02.webp" alt="Το δεύτερο Πομεράνιαν της ιστορίας" width="800" height="600" loading="lazy" decoding="async">
+          </div>
+          <p><strong>Καθώς μιλούσαν για το πού τα είχαν πάρει, ανακάλυψαν ότι είχαν τους ίδιους γονείς. Τα δύο Πομεράνιαν ήταν αδερφάκια.</strong></p>
+        </div>
+      </dialog>
+    </section>
     <section id="philosophy" class="section philosophy">
       <div class="philosophy-content">
         <div class="philosophy-text">
