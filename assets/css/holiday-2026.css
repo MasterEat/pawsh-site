@@ -1,4 +1,4 @@
-/* Seasonal decoration. Remove the stylesheet link to turn off the whole layer. */
+/* Seasonal decoration. Styles for the temporary Christmas decorations. */
 .pawsh-holiday-garlands {
   position: relative;
   z-index: 3;
@@ -12,9 +12,9 @@
   position: absolute;
   top: 0;
   width: var(--garland-width);
-  height: clamp(240px, 46vh, 500px);
+  height: var(--pawsh-holiday-length, clamp(240px, 46vh, 500px));
   background: url("../holiday/garland.webp") left top / 100% auto repeat-y;
-  mask-image: linear-gradient(to bottom, #000 84%, transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent);
 }
 
 .pawsh-holiday-garland--left {
@@ -73,7 +73,7 @@
 .pawsh-holiday-trees {
   position: absolute;
   inset: 0;
-  z-index: 1;
+  z-index: 2;
   pointer-events: none;
 }
 
@@ -84,7 +84,11 @@
   bottom: clamp(12px, 3vw, 40px);
   width: clamp(60px, 8.5vw, 114px);
   aspect-ratio: 114 / 156;
-  background: url("../holiday/tree.webp") center / contain no-repeat;
+  background:
+    radial-gradient(circle at 50% 32%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
+    radial-gradient(circle at 41% 55%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
+    radial-gradient(circle at 62% 72%, #fff8df 0 1px, #ffc96c 2px, transparent 6px),
+    url("../holiday/tree.webp") center / contain no-repeat;
   filter: drop-shadow(0 3px 4px #071b1766);
 }
 
@@ -100,7 +104,7 @@
 @media (max-width: 700px) {
   .pawsh-holiday-garland {
     --garland-width: clamp(15px, 5vw, 22px);
-    height: clamp(100px, 22vh, 180px);
+    height: var(--pawsh-holiday-length, clamp(100px, 22vh, 180px));
   }
 
   .pawsh-holiday-garland--left { left: 0; }
@@ -114,4 +118,40 @@
 
   .pawsh-holiday-trees::before { left: 10px; }
   .pawsh-holiday-trees::after { right: 10px; }
+}
+
+#mobile-menu:has(> .pawsh-holiday-menu-garland) {
+  overflow-y: auto;
+}
+
+.pawsh-holiday-menu-garland {
+  position: relative;
+  align-self: center;
+  flex: 0 0 22px;
+  width: 76px;
+  margin-bottom: 6px;
+  pointer-events: none;
+}
+
+.pawsh-holiday-menu-garland::before,
+.pawsh-holiday-menu-garland::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.pawsh-holiday-menu-garland::before {
+  width: 22px;
+  height: 73px;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%) rotate(-90deg);
+  background: url("../holiday/garland.webp") center / contain no-repeat;
+  mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent);
+}
+
+.pawsh-holiday-menu-garland::after {
+  background:
+    radial-gradient(circle at 25% 51%, #fff7da 0 1px, #ffc96c 2px, transparent 5px),
+    radial-gradient(circle at 50% 44%, #fff7da 0 1px, #ffc96c 2px, transparent 5px),
+    radial-gradient(circle at 75% 53%, #fff7da 0 1px, #ffc96c 2px, transparent 5px);
 }
