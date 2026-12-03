@@ -122,26 +122,18 @@
   margin-top: clamp(1.5rem, 4vw, 3rem);
 }
 
-.pawsh-about__placeholder {
-  display: grid;
-  justify-items: center;
-  align-content: center;
-  gap: 0.5rem;
-  min-height: clamp(13rem, 27vw, 21rem);
-  padding: 1.25rem;
-  border: 2px dashed var(--about-border);
+.pawsh-about__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 42%;
   border-radius: 1.25rem;
-  background: var(--about-beige);
-  color: var(--accent);
-  text-align: center;
 }
 
-.pawsh-about__placeholder + .pawsh-about__placeholder {
-  background: var(--about-cream);
-}
-
-.pawsh-about__placeholder p {
-  font: 700 1.5rem/1.2 "EB Garamond", Georgia, serif;
+.pawsh-about__photo--cat {
+  object-position: center 55%;
 }
 
 .pawsh-about .pawsh-about__closing {
@@ -210,6 +202,11 @@
   .pawsh-about__care-intro,
   .pawsh-about__photos {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+
+  .pawsh-about__photo {
+    height: clamp(16rem, 27vw, 21rem);
+    aspect-ratio: auto;
   }
 
   .pawsh-about__cta {
