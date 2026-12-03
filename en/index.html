@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
-  <link rel="stylesheet" href="../assets/css/home.css">
+  <link rel="stylesheet" href="../assets/css/home.css?v=story-pair-1">
  <!-- Favicon & App Icons -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -514,7 +514,8 @@
     <section class="section pawsh-story" aria-labelledby="pawsh-story-heading">
       <div class="pawsh-story__card">
         <div class="pawsh-story__cover">
-          <img src="../assets/images/pawsh-pomeranian-story-01.webp" alt="Light-coloured Pomeranian in a gold bow tie at Pawsh" width="1200" height="1600" loading="lazy" decoding="async">
+          <img src="../assets/images/pawsh-pomeranian-story-01.webp" alt="Light-coloured Pomeranian in a gold bow tie at Pawsh" width="72" height="96" loading="lazy" decoding="async">
+          <img src="../assets/images/pawsh-pomeranian-story-02.webp" alt="Light-coloured Pomeranian in a patterned tie at Pawsh" width="72" height="96" loading="lazy" decoding="async">
         </div>
         <div class="pawsh-story__copy">
           <p class="pawsh-story__label">True story</p>
@@ -538,6 +539,12 @@
           <p><strong>When they compared notes about where they’d got them, they discovered the dogs had the same parents. The two Pomeranians were siblings.</strong></p>
         </div>
       </dialog>
+    <script>
+      document.querySelector('[data-pawsh-story-open]').addEventListener('click', () => {
+        const dialog = document.getElementById('pawsh-story-dialog');
+        if (!dialog.open) dialog.showModal();
+      });
+    </script>
     </section>
     <section id="philosophy" class="section philosophy">
       <div class="philosophy-content">
@@ -828,7 +835,7 @@
   </footer>
   <button id="back-to-top" aria-label="Back to top">&#8593;</button>
     
-  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/main.js?v=story-pair-1"></script>
 
   <script>
     const menuButton = document.getElementById("menu-button");
