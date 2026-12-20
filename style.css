@@ -2356,30 +2356,39 @@ footer a {
 
 /* Champagne backlight for desktop navigation only */
 @media (min-width: 768px) {
-  header nav.flex.justify-center > a {
+  header nav.flex.justify-center :is(a) {
     position: relative;
-    border-radius: 3px;
-    transition: box-shadow 250ms ease, text-shadow 250ms ease, color 250ms ease;
+    isolation: isolate;
+    transition: text-shadow 250ms ease, color 250ms ease;
   }
-  header nav.flex.justify-center > a:focus-visible {
+  header nav.flex.justify-center :is(a)::after {
+    content: "";
+    position: absolute;
+    inset: -4px -8px;
+    border-radius: 3px;
+    pointer-events: none;
+    opacity: 0;
     box-shadow: 0 0 7px 1px rgba(216, 201, 167, .65),
                 0 0 17px 3px rgba(216, 201, 167, .35);
+    transition: opacity 250ms ease;
+  }
+  header nav.flex.justify-center :is(a):focus-visible {
     outline: 1px solid #d8c9a7;
-    outline-offset: 3px;
+    outline-offset: 4px;
     color: #f5e9cd;
     text-shadow: 0 0 7px rgba(216, 201, 167, .85), 0 0 17px rgba(216, 201, 167, .45);
     text-decoration: none;
   }
+  header nav.flex.justify-center :is(a):focus-visible::after { opacity: 1; }
 }
 @media (min-width: 768px) and (hover: hover) {
-  header nav.flex.justify-center > a:hover {
-    box-shadow: 0 0 7px 1px rgba(216, 201, 167, .65),
-                0 0 17px 3px rgba(216, 201, 167, .35);
+  header nav.flex.justify-center :is(a):hover {
     color: #f5e9cd;
     text-shadow: 0 0 7px rgba(216, 201, 167, .85), 0 0 17px rgba(216, 201, 167, .45);
     text-decoration: none;
   }
+  header nav.flex.justify-center :is(a):hover::after { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
-  header nav.flex.justify-center > a { transition: none; }
+  header nav.flex.justify-center :is(a), header nav.flex.justify-center :is(a)::after { transition: none; }
 }
