@@ -2352,3 +2352,30 @@ footer a {
   object-fit: contain;
   background-color: #eee5d3;
 }
+
+
+/* Champagne backlight for desktop navigation only */
+@media (min-width: 768px) {
+  header nav.flex.justify-center > a {
+    position: relative;
+    border-radius: 3px;
+    transition: box-shadow 250ms ease;
+  }
+  header nav.flex.justify-center > a:focus-visible {
+    box-shadow: 0 0 7px 1px rgba(216, 201, 167, .65),
+                0 0 17px 3px rgba(216, 201, 167, .35);
+    outline: 1px solid #d8c9a7;
+    outline-offset: 3px;
+    text-decoration: none;
+  }
+}
+@media (min-width: 768px) and (hover: hover) {
+  header nav.flex.justify-center > a:hover {
+    box-shadow: 0 0 7px 1px rgba(216, 201, 167, .65),
+                0 0 17px 3px rgba(216, 201, 167, .35);
+    text-decoration: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  header nav.flex.justify-center > a { transition: none; }
+}
